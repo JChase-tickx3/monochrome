@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONOCHROME | Осознанная мода</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">MONOCHROME</a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">О нас</a></li>
+                    <li><a href="#products" class="nav__link">Коллекция</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn--black header__btn">Связаться</a>
+            <button class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero--no-image">
+            <div class="container hero__content">
+                <h1 class="hero__title">MONOCHROME</h1>
+                <p class="hero__subtitle">Базовый гардероб из натуральных тканей, созданный вручную для долгой жизни.
+                </p>
+                <a href="#products" class="btn btn--white">Смотреть коллекцию</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">О нас & Преимущества</h2>
+                <div class="advantages__grid">
+                    <article class="adv-card">
+                        <div class="adv-card__icon">🌿</div>
+                        <h3 class="adv-card__title">100% Органика</h3>
+                        <p>Используем только сертифицированный лен и органический хлопок.</p>
+                    </article>
+                    <article class="adv-card">
+                        <div class="adv-card__icon">🧵</div>
+                        <h3 class="adv-card__title">Сделано в Казахстане</h3>
+                        <p>Собственное производство в Астане. Контроль каждого этапа.</p>
+                    </article>
+                    <article class="adv-card">
+                        <div class="adv-card__icon">📦</div>
+                        <h3 class="adv-card__title">Eco Упаковка</h3>
+                        <p>Полный отказ от пластика, используем переработанный картон.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title">Коллекция "База"</h2>
+                <div class="products__grid">
+                    <article class="product-card">
+                        <img src="https://static.monochrome.ru/iSovlbWLZ3SAuMUofAI1K04f0SqCdmZELIwWsuO6t2g/catalog/w1500-monochrome200330538-545353b1bf.jpg.webp"
+                            alt="ропордргпгш">
+                        <h3 class="product-card__title">HOODIE CLASSY PURPLE HAZE</h3>
+                        <p class="product-card__price">32 000 ₸</p>
+                        <a href="#contact" class="btn btn--black">Подробнее</a>
+                    </article>
+                    <article class="product-card">
+                        <img src="https://static.monochrome.ru/w4t2fQlmXg_9AJ46HbHtkeEftlGjGDHWBb_UWWsaB9c/catalog/w1500-monochrome240223201-d10a1aa1d1.jpeg.webp"
+                            alt="Сметана">
+                        <h3 class="product-card__title">SWEATER FLAME SAND</h3>
+                        <p class="product-card__price">21 000 ₸</p>
+                        <a href="#contact" class="btn btn--black">Подробнее</a>
+                    </article>
+                    <article class="product-card">
+                        <img src="https://static.monochrome.ru/sVZWWUrn7T5b35B1kfUuFFb9dmLM_1-CbRUf1s6tyOk/catalog/w1500-monochrome200330358-6bd2842e32.jpg.webp"
+                            alt="Балаболики">
+                        <h3 class="product-card__title">PANTS CLASSY RASPBERRY</h3>
+                        <p class="product-card__price">35600₸</p>
+                        <a href="#contact" class="btn btn--black">Подробнее</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">Отзывы клиентов</h2>
+                <div class="reviews__grid">
+                    <div class="review-card">
+                        <p class="review-card__text">"Качество ткани просто вау. Ношу костюм уже второй сезон, выглядит
+                            как новый."</p>
+                        <p class="review-card__author">— Ания, Алматы</p>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-card__text">"Минимализм в лучшем проявлении. Радует, что в КЗ делают такой
+                            уровень."</p>
+                        <p class="review-card__author">— Алия, Астана</p>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-card__text">"Очень вежливый сервис и быстрая доставка. Эко-упаковка — отдельный
+                            респект."</p>
+                        <p class="review-card__author">— Камила, Актау</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Связаться с нами</h2>
+                <form id="leadForm" class="form">
+                    <div class="form__group" id="nameGroup">
+                        <input type="text" id="name" class="form__input" placeholder="Ваше имя">
+                        <span class="error-msg">Имя должно содержать минимум 2 символа</span>
+                    </div>
+                    <div class="form__group" id="phoneGroup">
+                        <input type="tel" id="phone" class="form__input" placeholder="Телефон или Email">
+                        <span class="error-msg">Заполните это поле</span>
+                    </div>
+                    <label class="form__checkbox">
+                        <input type="checkbox" id="agreement" required> Согласие на обработку данных
+                    </label>
+                    <button type="submit" class="btn btn--black">Отправить заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__logo">MONOCHROME</div>
+            <div class="footer__links">
+                <a href="#about">О нас</a>
+                <a href="#products">Коллекция</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <p class="footer__copy">© 2026 MONOCHROME. Роботу виконав Гринько Єгор.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
